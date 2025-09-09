@@ -9,6 +9,8 @@
 </head>
 <body>
     <div class="container">
+    
+<button id="toggleDark">Modo Noturno</button>
         <h1>Cadastro de Funcionários</h1>
         <form id="cadastroForm" action="action_page.html" method="GET" onsubmit="return validarFormulario()">
             <label for="cpf">CPF:</label>
@@ -28,22 +30,22 @@
             <span class="error" id="cidadeError"></span>
 
             <label for="estado">Estado:</label>
-            <select id="estado" name="estado" required>
+            <select id="estado" name="estado" >
                 <option value="">Selecione</option>
                 <option value="SP">SP</option>
                 <option value="RJ">RJ</option>
                 <option value="MG">MG</option>
                 <option value="ES">ES</option>
-                <!-- Adicione outros estados conforme necessário -->
+              
             </select>
             <span class="error" id="estadoError"></span>
 
             <label for="nascimento">Nascimento:</label>
-            <input type="date" id="nascimento" name="nascimento" required>
+            <input type="date" id="nascimento" name="nascimento" >
             <span class="error" id="nascimentoError"></span>
 
             <label for="salario">Salário:</label>
-            <input type="text" id="salario" name="salario" placeholder="Ex: 3500.00" required>
+            <input type="text" id="salario" name="salario" placeholder="Ex: 3500.00" >
             <span class="error" id="salarioError"></span>
 
             <label for="email">E-mail:</label>

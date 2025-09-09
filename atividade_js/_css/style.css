@@ -12,6 +12,22 @@ body {
             border-radius: 8px;
             box-shadow: 0 0 10px #ccc;
         }
+
+        .dark-mode {
+        background: #222 !important;
+        color: #eee !important;
+        }
+        .dark-mode input,
+        .dark-mode select {
+            background: #333;
+            color: #eee;
+            border-color: #555;
+        }
+        .dark-mode button {
+            background: #444;
+            color: #fff;
+        }
+        
         h1 {
             text-align: center;
             color: #333;
